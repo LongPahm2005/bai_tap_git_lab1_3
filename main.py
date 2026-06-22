@@ -1,4 +1,3 @@
 def tinh_diem_gpa(diem_so):
-  #TODO: can cap nhat logic quy doi sang he 4
-  return 0.0
+  return round((diem_so/10)*4.2)
 print("diem GPA he 4 la: ", tinh_diem_gpa(8.5))
